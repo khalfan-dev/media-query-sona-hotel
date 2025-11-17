@@ -1,0 +1,392 @@
+ @media (max-width: 1024px) {
+  .hero h2 {
+    font-size: 2.2em;
+  }
+  .hero p {
+    font-size: 1em;
+  }
+  .service-grid,
+  .room-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+/* ===== TABLETS (max 768px) ===== */
+@media (max-width: 768px) {
+  .header .container {
+    padding: 10px 0;
+  }
+
+  .logo {
+    font-size: 1.2em;
+  }
+
+  .hero h2 {
+    font-size: 2em;
+  }
+
+  .hero p {
+    font-size: 0.95em;
+  }
+
+  .booking-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .service-grid,
+  .room-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .room-card img {
+    height: 180px;
+  }
+}
+
+/* ===== MOBILE PHONES (max 576px) ===== */
+@media (max-width: 576px) {
+  .hero {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .hero h2 {
+    font-size: 1.7em;
+  }
+
+  .hero p {
+    font-size: 0.9em;
+  }
+
+  .booking-form {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .service-card,
+  .room-card {
+    padding: 15px;
+  }
+
+  .contact h2 {
+    font-size: 1.4em;
+  }
+
+  .whatsapp-btn {
+    padding: 10px 20px;
+    font-size: 0.9em;
+  }
+}
+
+/* ===== VERY SMALL DEVICES (max-width: 400px) ===== */
+@media (max-width: 400px) {
+  .hero h2 {
+    font-size: 1.5em;
+  }
+
+  .hero p {
+    font-size: 0.85em;
+  }
+
+  .booking-form input {
+    font-size: 0.9em;
+  }
+
+  .service-card img {
+    width: 50px;
+  }
+
+  .room-card img {
+    height: 150px;
+  }
+}
+ /* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+.header .container {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav a:hover, .nav a.active {
+  color: #f0c14b;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1501117716987-c8e1ecb210ab?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+/* ===== BOOKING FORM ===== */
+.booking-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: white;
+  color: black;
+  border-radius: 10px;
+  padding: 20px;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.9em;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.booking-form button {
+  padding: 10px 25px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.booking-form button:hover {
+  background: #f0c14b;
+  color: black;
+}
+
+/* ===== SERVICES ===== */
+.services {
+  padding: 80px 20px;
+  text-align: center;
+  background: #fff;
+}
+
+.services h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: #fafafa;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-8px);
+}
+.service-card img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* ===== ROOMS ===== */
+.rooms {
+  background: #f8f8f8;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.rooms h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.room-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.room-card:hover {
+  transform: translateY(-5px);
+  animation-name: rotate;
+  animation-duration: 0.7s;
+}
+.room-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.room-card h3 {
+  margin: 15px 0 5px;
+}
+.room-card p {
+  font-size: 0.9em;
+  padding: 0 15px;
+}
+.room-card span {
+  display: block;
+  margin: 10px 0 20px;
+  color: #e67e22;
+  font-weight: bold;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #25d366;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.whatsapp-btn:hover {
+  background: #1ebd5a;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .booking-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav {
+    display: none;
+  }
+}
+
+/* ===== CARD HOVER INFO ===== */
+.service-card, .room-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-info {
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  padding: 15px;
+  text-align: center;
+  transition: bottom 0.3s ease;
+}
+
+.service-card:hover .card-info,
+.room-card:hover .card-info {
+  bottom: 0;
+}
+
+.room-card .card-info span {
+  display: block;
+  margin-top: 10px;
+  color: #e67e22;
+  font-weight: bold;
+}
